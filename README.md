@@ -1,3 +1,5 @@
+![OMD Map Builder](docs/images/header_1300x372.jpg)
+
 # OMD Map Builder
 
 Custom maps, a versus mode and new traps for **Orcs Must Die! Deathtrap**.
@@ -7,6 +9,8 @@ the game. This repo is the full source of the app, the map builder, the mods and
 
 Orcs Must Die! Deathtrap is made by Robot Entertainment, and all credit for the game goes to them. This is a
 fan-made mod made out of love for their game. It is not affiliated with or endorsed by Robot Entertainment.
+
+![The Map Maker](docs/images/1_map_maker.jpg)
 
 ## What's in it
 
@@ -18,6 +22,7 @@ fan-made mod made out of love for their game. It is not affiliated with or endor
 | `mods/` | The new traps and modes: Guardian Archer, Trap Barricade, Giant Flip, Endless. UE4SS Lua scripts plus the Python scripts that made their game files |
 | `mapgen/` | Python scripts that generated or edited the starter maps |
 | `maps/` | The four starter maps (`*.omdmap.json`): Helm's Deep, B- Day Orcmaha beach, VS Parking, VS Twin Keeps |
+| `packaging/` | `make_pack.py`, which builds the release zip players download (installer, game files, app, maps) |
 | `docs/` | Player guide (`START HERE.html`) and two guides written for AI assistants: making maps, and how it all works |
 
 New to the code? Start with `docs/AI guide - how it all works.md`. It works just as well for people.
@@ -26,6 +31,12 @@ New to the code? Start with `docs/AI guide - how it all works.md`. It works just
 
 Download the release from Nexus Mods and follow `START HERE.html`. In short: close the game, run `Install.bat`,
 open OMD Map Builder and press **Build & install**.
+
+## Screenshots
+
+![The four starter maps](docs/images/2_four_maps.jpg)
+![Versus mode](docs/images/3_versus.jpg)
+![New traps and modes](docs/images/4_traps.jpg)
 
 ## Building it yourself
 

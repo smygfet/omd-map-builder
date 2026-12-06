@@ -51,7 +51,18 @@ python tools\exe_src\build_exe.py
 
 The result is `Documents\Claud OMD\OMD Map Builder.exe`. Its log is `notes\build_exe.txt`.
 
-## 5. Making changes
+## 5. Make the release zip
+
+```
+python packaging\make_pack.py
+```
+
+Copy `packaging/make_pack.py` to `tools\make_friend_pack.py` first; it expects the docs in `tools\pack\` (from `docs/`) and the
+maps in `%LOCALAPPDATA%\OMD Map Builder\maps`. It writes `OMD Map Builder Pack.zip` to your Desktop and `share\`.
+The zip holds the game-side mod files as installed in your game, the app, the four maps, the installer and the AI guides.
+Its log is `notes\friend_pack.txt`.
+
+## 6. Making changes
 
 - **Map Maker:** edit `app/mapmaker.html`. It's one self-contained page, so you can also open it straight in a browser.
 - **How maps are built:** `app/builder.py` drives it; `builder/mapv2.py` turns a map into a build plan
