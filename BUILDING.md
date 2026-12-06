@@ -53,13 +53,14 @@ The result is `Documents\Claud OMD\OMD Map Builder.exe`. Its log is `notes\build
 
 ## 5. Make the release zip
 
+Copy `packaging/make_pack.py` to `tools\make_friend_pack.py` and the files in `docs/` to `tools\pack\`, then run:
+
 ```
-python packaging\make_pack.py
+python tools\make_friend_pack.py
 ```
 
-Copy `packaging/make_pack.py` to `tools\make_friend_pack.py` first; it expects the docs in `tools\pack\` (from `docs/`) and the
-maps in `%LOCALAPPDATA%\OMD Map Builder\maps`. It writes `OMD Map Builder Pack.zip` to your Desktop and `share\`.
-The zip holds the game-side mod files as installed in your game, the app, the four maps, the installer and the AI guides.
+It takes the maps from `%LOCALAPPDATA%\OMD Map Builder\maps` and the game-side mod files as installed in your game,
+and writes `OMD Map Builder Pack.zip` (installer, app, maps, AI guides) to your Desktop and `share\`.
 Its log is `notes\friend_pack.txt`.
 
 ## 6. Making changes
